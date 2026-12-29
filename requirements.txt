@@ -1,0 +1,11 @@
+# Proposed compatibility pins; not a recovered historical environment.
+# Install the appropriate CUDA/CPU PyTorch build separately if necessary.
+torch==2.5.1
+transformers==4.46.3
+datasets==2.21.0
+evaluate==0.4.3
+accelerate==1.1.1
+numpy==1.26.4
+sentencepiece==0.2.0
+protobuf>=4.25,<6
+scikit-learn==1.5.2
